@@ -10,7 +10,8 @@ public class BaseLibrary {
 	
 @Test
 public void launchlUrl()
-  {
+
+{
 		WebDriverManager.chromedriver().setup();
      WebDriver driver = new ChromeDriver();	
     }
